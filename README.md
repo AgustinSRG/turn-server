@@ -36,7 +36,7 @@ Example compose file:
 version: "3.7"
 
 services:
-  cdn_server:
+  turn_server:
     image: asanrom/turn-server
     ports:
       - "3478:3478/tcp"
